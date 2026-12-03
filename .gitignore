@@ -19,3 +19,6 @@ Thumbs.db
 *.keystore
 *.jks
 *.sig
+
+# Local agent instructions (never push to public GitHub)
+AGENTS.md
